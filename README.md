@@ -5,6 +5,9 @@ This project is a Heart Disease Prediction System that uses Machine Learning (St
 The system predicts the likelihood of heart disease based on user-entered medical attributes.
 It is designed for academic submission, demonstrations, and research purposes.
 
+**How it Works:** [Click Here](https://drive.google.com/file/d/1tRDf_PYkyIQ4EaYNcNdQTsUfO7GpOQBo/view)
+
+
 **The project Structure:**
 
 heart_disease_full_project/
